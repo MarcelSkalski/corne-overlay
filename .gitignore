@@ -1,0 +1,10 @@
+# Swift Package Manager
+.build/
+.swiftpm/
+Package.resolved
+
+# Built app (create it with ./build-app.sh)
+KeyboardOverlay.app/
+
+# macOS
+.DS_Store
