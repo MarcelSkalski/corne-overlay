@@ -4,6 +4,23 @@ A small macOS menu bar app that shows the keys of the active [Miryoku](https://g
 
 When you hold a layer key, for example Space for the Nav layer, the overlay switches to that layer right away and marks the key you are holding. This helps you learn a layered 36-key layout without looking at the keyboard.
 
+![Overlay showing the Base layer](docs/screenshots/base.png)
+
+## Screenshots
+
+One screenshot per layer. While a layer key is held, the overlay shows that layer and outlines the held key in white ("gehalten" = held). Grey keys marked "2× tippen" (tap twice) switch the base layer or enter the bootloader.
+
+| | |
+|---|---|
+| **Nav** (hold Space) | **Mouse** (hold Tab) |
+| ![Nav layer](docs/screenshots/nav.png) | ![Mouse layer](docs/screenshots/mouse.png) |
+| **Media** (hold Esc) | **Button** (hold Z or /) |
+| ![Media layer](docs/screenshots/media.png) | ![Button layer](docs/screenshots/button.png) |
+| **Num** (hold Backspace) | **Sym** (hold Enter) |
+| ![Num layer](docs/screenshots/num.png) | ![Sym layer](docs/screenshots/sym.png) |
+| **Fun** (hold Delete) | |
+| ![Fun layer](docs/screenshots/fun.png) | |
+
 ## How it works
 
 While a layer key is only being held, a keyboard sends nothing to the computer. That is why the app cannot work out the active layer on its own. The keyboard firmware reports it instead:
@@ -72,6 +89,7 @@ The firmware uses the host OS byte to choose the clipboard shortcuts (⌘ on mac
 ```
 Package.swift
 build-app.sh                  builds KeyboardOverlay.app
+docs/screenshots/             README images
 Sources/KeyboardOverlay/
   main.swift                  app, overlay window, menu
   OverlayView.swift           SwiftUI drawing of the keyboard
